@@ -86,7 +86,9 @@ File: infisical-sync.yaml
           secretNamespace: production
         - secretName: k8s-app-secret
           secretNamespace: default
-          
+
+
+
     kubectl apply -f infisical-sync.yaml
 
 # 6. Verification & Troubleshooting
